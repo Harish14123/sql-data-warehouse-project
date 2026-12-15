@@ -1,4 +1,4 @@
-# Data Warehose and Analytics Project
+# SQL Data Warehose Project
 
 ## 📌 Project Overview
 
