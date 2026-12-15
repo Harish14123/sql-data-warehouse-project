@@ -22,7 +22,6 @@ Through this project, I gained practical experience in SQL development, ETL proc
 
 This project follows the Medallion Architecture, which consists of three layers:
 
-![Data Architecture](02_docs/data_architecture.png)
 
 ### 1. Bronze Layer
 - Stores raw data from CRM and ERP source systems.
